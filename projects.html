@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <title>Projects · Garweet Sresth</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="MobileOptimized" content="320" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      document.documentElement.className =
+        document.documentElement.className.replace(/\bno-js\b/g, "") + " js ";
+    </script>
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/background.css" />
+  </head>
+  <body>
+    <div class="masthead">
+      <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+          <nav id="site-nav" class="greedy-nav">
+            <button aria-label="Toggle navigation"><div class="navicon"></div></button>
+            <ul class="visible-links">
+              <li class="masthead__menu-item masthead__menu-item--lg">
+                <a href="index.html">Garweet Sresth</a>
+              </li>
+              <li class="masthead__menu-item">
+                <a href="files/Garweet_Sresth_Resume.pdf" target="_blank">CV/Bio</a>
+              </li>
+              <li class="masthead__menu-item"><a href="publications.html">Publications</a></li>
+            </ul>
+            <ul class="hidden-links hidden"></ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <div id="main" role="main">
+      <div class="sidebar sticky">
+        <div itemscope itemtype="https://schema.org/Person">
+          <div class="author__content">
+            <p class="author__bio">
+              Software Engineer at Microsoft<br />
+              Machine Learning Researcher
+            </p>
+          </div>
+          <div class="author__urls-wrapper">
+            <button class="btn btn--inverse">Follow</button>
+            <ul class="author__urls social-icons">
+              <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Bengaluru, India</li>
+              <li>
+                <a href="mailto:garweetsresth@gmail.com">
+                  <i class="fa fa-fw fa-envelope-square" aria-hidden="true"></i> Email
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+        <div class="page__inner-wrap">
+          <header><h1 class="page__title">Research &amp; Projects</h1></header>
+          <section class="page__content" itemprop="text">
+            <h2>Unlabelled Compressed Sensing with Priors</h2>
+            <p><em>IIT Bombay, July 2023–June 2024</em></p>
+            <p>
+              Studied sparse regression when measurement correspondence is partially unknown.
+              Developed Augmented Robust LASSO and Augmented Hard Thresholding Pursuit approaches,
+              along with recovery conditions, estimation-error bounds, and geometric convergence
+              guarantees.
+            </p>
+            <p>
+              <a
+                href="https://github.com/garweet/Unlabelled-Compressive-Sensing-under-Sparse-Permutation-and-Prior-Information"
+              >View code on GitHub</a>
+            </p>
+
+            <h2>Unlabelled Sensing with Priors</h2>
+            <p><em>IIT Bombay, August 2022–June 2023</em></p>
+            <p>
+              Derived an estimator and an upper bound on reconstruction error that quantify how
+              known correspondences improve regression estimation. Demonstrated the method on
+              motion estimation with manually annotated and SIFT-matched point pairs.
+            </p>
+            <p><a href="https://arxiv.org/abs/2309.01397">Read paper</a></p>
+
+            <h2>Medical Image Registration</h2>
+            <p><em>IIT Bombay, September–November 2022</em></p>
+            <p>
+              Developed segmentation-guided inputs for multimodal CT-to-MRI registration. Improved
+              Dice score from 0.167 for the baseline RegUNet to 0.241 on the Learn2Reg dataset.
+            </p>
+            <p>
+              <a href="https://doi.org/10.36227/techrxiv.23371949.v1">Read paper</a>
+            </p>
+
+            <h2>Posterior Estimation in Node Bayesian Neural Networks</h2>
+            <p><em>Aalto University, May 2023</em></p>
+            <p>
+              Modelled latent distributions in Rank-1 Node Bayesian neural networks using
+              normalizing flows and derived an evidence lower bound suitable for efficient
+              optimization.
+            </p>
+
+            <h2>Automatic Speech Recognition</h2>
+            <p><em>IIT Bombay, October 2022</em></p>
+            <p>
+              Implemented a GMM-HMM recognizer for ten command words, achieving 89% training
+              accuracy and 82% test accuracy on the Google Speech Commands dataset.
+            </p>
+
+            <h2>Deep Learning for Quantitative Finance</h2>
+            <p><em>IIT Bombay, October 2022</em></p>
+            <p>
+              Trained a Transformer-based multivariate probabilistic forecasting model on eight
+              stock-price series and studied robustness across historical input lengths and
+              prediction horizons.
+            </p>
+          </section>
+        </div>
+      </article>
+    </div>
+    <div class="page__footer">
+      <footer>
+        <div class="page__footer-follow">
+          <ul class="social-icons">
+            <li><strong>Follow:</strong></li>
+            <li>
+              <a href="https://github.com/garweet">
+                <i class="fa fa-fw fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="page__footer-copyright">
+          &copy; 2026 Garweet Sresth. Powered by
+          <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp;
+          <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>.
+        </div>
+      </footer>
+    </div>
+    <script src="assets/js/main.min.js"></script>
+  </body>
+</html>

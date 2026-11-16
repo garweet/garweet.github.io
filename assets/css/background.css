@@ -1,0 +1,98 @@
+html,
+body {
+  background-color: #353a3f;
+  color: #e1e5e8;
+}
+
+.masthead,
+.greedy-nav,
+.page__footer {
+  background-color: #2c3034;
+}
+
+.masthead {
+  border-bottom-color: #4a5055;
+}
+
+.greedy-nav a,
+.masthead__menu-item a {
+  color: #d9dde0;
+}
+
+.greedy-nav a:hover,
+.masthead__menu-item a:hover {
+  color: #ffffff;
+}
+
+.greedy-nav .visible-links a::before {
+  background-color: #65c5e8;
+}
+
+.page,
+.page__inner-wrap,
+.page__content,
+.sidebar {
+  background-color: transparent;
+}
+
+.page__title,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.author__name {
+  color: #f4f6f7;
+}
+
+.page__content h1,
+.page__content h2,
+.page__content hr {
+  border-bottom-color: #555b61;
+}
+
+.page__content,
+.page__content p,
+.page__content li,
+.author__bio,
+.author__urls,
+.author__urls li {
+  color: #d7dbde;
+}
+
+.page__content strong,
+.page__content b {
+  color: #ffffff;
+}
+
+a,
+.page__content a,
+.author__urls a,
+.page__footer a {
+  color: #69c7e8;
+}
+
+a:hover,
+.page__content a:hover,
+.author__urls a:hover,
+.page__footer a:hover {
+  color: #a7e3f7;
+}
+
+.author__urls .fa,
+.social-icons .fa {
+  color: #aeb6bc;
+}
+
+.page__footer {
+  border-top-color: #4a5055;
+  color: #c2c8cc;
+}
+
+.page__footer strong {
+  color: #f4f6f7;
+}
+
+.btn--inverse {
+  border-color: #6d757c;
+  background-color: #42484e;
+  color: #ffffff;
+}
