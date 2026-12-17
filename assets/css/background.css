@@ -96,3 +96,20 @@ a:hover,
   background-color: #42484e;
   color: #ffffff;
 }
+
+.author__avatar img {
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+@media (min-width: 57.8125em) {
+  .author__avatar img {
+    width: 150px;
+    max-width: 150px;
+    padding: 0;
+    border: 0;
+  }
+}
